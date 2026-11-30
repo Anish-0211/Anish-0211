@@ -150,7 +150,7 @@ libfprint itself began as an academic project at the University of Manchester ba
 <!-- GITHUB_STATS:START -->
 | ⭐ Stars | 🔱 Forks | 📝 Commits | 👥 Contributors | 🕒 Last Updated |
 |:--------:|:--------:|:----------:|:---------------:|:---------------:|
-| **0** | **0** | **108** | **2** | 29/11/2026 |
+| **0** | **0** | **108** | **2** | 30/11/2026 |
 <!-- GITHUB_STATS:END -->
 
 <div align="center">
