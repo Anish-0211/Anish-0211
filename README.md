@@ -19,7 +19,7 @@ const anish = {
     location: "England 🇬🇧",
     role: "Full Stack AI Developer",
     company: "Future Technology Group Ltd",
-    experience: "4+ years",
+    experience: "5+ years",
     achievement: "🏆 MSc Graduation Prize Winner",
     expertise: ["LLMs & GenAI", "Multi-Agent Systems", "MLOps", "Cloud Architecture"],
     recentWin: "Reduced AWS costs from $90K → $22K/month (75% reduction) 💰",
